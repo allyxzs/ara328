@@ -1,0 +1,9 @@
+#!/bin/sh
+# ARA 328 — lançador: compila (se preciso) e executa o agente.
+# Uso: bin/ara328 [comando...]   (sem comando, mostra o demo)
+set -e
+cd "$(dirname "$0")/.."
+if [ ! -x target/release/ara328 ]; then
+    cargo build --release
+fi
+exec target/release/ara328 "$@"
