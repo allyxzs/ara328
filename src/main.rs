@@ -1,4 +1,5 @@
 //! ARA 328 — agente de criptografia educacional (CLI).
+//! Linguagem principal: Rust.
 //!
 //! Uso:
 //!   ara328                  mostra o demo
