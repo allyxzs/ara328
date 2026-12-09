@@ -1,0 +1,18 @@
+[package]
+name = "ara328"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 328 — agente de criptografia educacional: SHA-256, HMAC, RSA, Diffie-Hellman, curvas elípticas, cifras clássicas e Base64. Só std, zero dependências."
+license = "MIT"
+authors = ["allyxzs"]
+
+[lib]
+name = "ara328"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara328"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 2
